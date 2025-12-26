@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creating a form</title>
+  </head>
+  <body>
+    <div
+      style="
+        color: blue;
+        font-size: larger;
+        background-color: hsl(135, 96%, 30%);
+      "
+    >
+      <h1 id="title">Making a new form page</h1>
+      <p id="description" style="color: aliceblue; font-weight: 300">
+        This form will contain information about Mr Gabriel
+      </p>
+
+      <form id="Survey-form"></form>
+      <div class="Form class">
+        <label for="First Name">First Name</label>
+        <input
+          type="text"
+          id="First Name"
+          placeholder="Enter your First Name"
+          class="Form Input"
+          required
+        />
+      </div>
+
+      <div class="Form class">
+        <label for="Last Name">Last Name</label>
+        <input
+          type="text"
+          id="Last Name"
+          placeholder="Enter your Last Name"
+          class="Form Input"
+          required
+        />
+      </div>
+      <div class="Form class">
+        <label for="School Name">School Name</label>
+
+        <input
+          type="text"
+          id="School Name"
+          placeholder="Enter school name"
+          class="Form Input"
+          required
+        />
+      </div>
+      <div class="Form Class">
+        <label for="Search"> Search </label>
+        <input
+          type="text"
+          id="Search"
+          placeholder="Search"
+          class="Form Input"
+          required
+        />
+        <button type="submit">search</button>
+      </div>
+      <div class="button">
+        <input type="radio" name="General" id="1" />
+        <label for="General"> General</label>
+      </div>
+      <div class="Form class">
+        <label for="E-Mail">E-Mail</label>
+        <input
+          type="email"
+          placeholder="Enter your mail"
+          class="Form input"
+          id="E-Mail"
+          required
+        />
+      </div>
+      <div class="Form class">
+        <label for="Password">Password</label>
+        <input
+          type="password"
+          id="Password"
+          placeholder="Enter Password"
+          class="Form Input"
+          required
+        />
+      </div>
+      <div class="Form class">
+        <p>Which option is your Favorite Food</p>
+        <select name="dropdown" id="dropdown" class="Form Input" required>
+          <option value="" disabled selected>Pick your favorite food</option>
+          <option value="Beans">Beans</option>
+          <option value="Amala and Ewedu">Amala and Ewedu</option>
+          <option value="Spag">Spag</option>
+          <option value="Red">Red</option>
+          <option value="Purple">Purple</option>
+        </select>
+      </div>
+      <div class="Form class">
+        <input type="submit"  value="submit" class="Form submit">
+        <input type="reset" value="reset" class="Form reset">
+      </div>
+    </div>
+  </body>
+</html>

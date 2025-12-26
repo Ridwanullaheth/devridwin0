@@ -1,0 +1,50 @@
+
+/*.body { background-color:rgb(196, 255, 241);
+    display: grid;
+    place-items: center ;
+    font-size: 15px;
+    padding: 7%;
+    
+}
+.qrcode { background-color: white;
+border-radius: 0.7rem;
+
+padding: 2%; padding-top: 2%;
+width: 20%; height: 100%;}
+.img { width: 100%; ;}
+h1 { font-size:1.2rem; font-weight: 600;}
+.p1 { font-size: 0.7rem; font-weight: 200; letter-spacing: 1px;}*/
+body {
+	font-family: "Outfit", sans-serif;
+	min-height: 100vh;
+	background: #d0ebff;
+}
+
+figure {
+	max-width: 260px;
+	margin: 0 auto;
+	text-align: center;
+	background: #fff;
+	padding: 14px;
+	border-radius: 16px;
+	box-shadow: 4px 10px 12px 0px rgba(0, 0, 0, 0.2);
+}
+
+figure img {
+	width: 100%;
+	border-radius: 12px;
+}
+
+figcaption {
+	padding: 10px 8px;
+}
+
+figcaption h1 {
+	font-size: 20px;
+}
+
+figcaption p {
+	font-size: 15px;
+	color: #adb5bd;
+}
+

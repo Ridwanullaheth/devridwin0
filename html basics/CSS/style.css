@@ -1,0 +1,27 @@
+p {
+    color: hotpink;
+    border: 2px dotted teal;
+  }
+  h1,
+  h3 {
+    background-color: bisque;
+    border:green 5px dashed;
+    padding: 20px;
+  }
+
+  h2 { background-color: brown; border: greenyellow 20px;
+
+  }
+  .good {
+    color: orange;
+    font-size: larger;
+    font-weight: bold;
+  }
+  .bad {
+    background-color: teal;
+    font-size: medium;
+    text-transform: uppercase;
+  }
+  #danger {
+    color: red; font-size:larger; font-weight: bolder; text-transform: uppercase;
+  }

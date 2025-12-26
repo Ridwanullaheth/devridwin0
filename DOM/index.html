@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM 101</title>
+   
+  </head>
+  <style>
+    .red-square {
+      width: 200px;
+      height: 200px;
+      background-color: crimson;
+      margin-bottom: 10px;
+    }
+  </style>
+  <body>
+    <div class="red-square"></div>
+    <div class="red-square"></div>
+    <div class="red-square"></div>
+
+    <ol>
+      <li class="modified">beans</li>
+      <li>Rice</li>
+      <li class="modified">Yam</li>
+      <li>Orange</li>
+      <li class="modified">Mango</li>
+    </ol>
+    
+    <p id="demo"> </p>
+    <script src="./dom.js"></script>
+
+  </body>
+  <script>
+    const firstDiv = document.querySelector(".red-square").style;
+    /*document.body.querySelector("div").style.backgroundColor = "limegreen"*/
+    firstDiv.backgroundColor = "limegreen";
+    firstDiv.marginBottom = "20px";
+
+    /* or 
+    const firstDiv = document.querySelector(".red-square").
+    /*document.body.querySelector("div").style.backgroundColor = "limegreen"
+    firstDiv.style.backgroundColor = "limegreen";
+    firstDiv.style.marginBottom = "20px";*/
+
+    
+  </script>
+</html>

@@ -1,0 +1,105 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Karla", serif;
+  box-sizing: border-box;
+}
+.container .title {
+  font-weight: 400;
+  color: rgb(225, 74, 74);
+  font-size: 25px;
+  padding-bottom: 20px;
+}
+
+.body {
+    place-items: center;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  background-color: rgb(223, 241, 231);
+}
+
+.row {
+  width: 6px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6%;
+}
+
+.last {
+  margin-left: 100px;
+}
+.lst {
+  width: 220px;
+  height: 100%;
+  border-radius: 5px;
+}
+
+.fst {
+    width: 220px;
+    height: 100%;
+    border-radius: 5px;
+  }
+
+.container {
+    background-color: white;
+  width: 50rem;
+  border-right: 5%;
+  width: 50%;
+  height: 100%;
+  border-radius: 1rem;
+  max-width: 700px;
+  padding: 25px 30px;
+}
+.General-Enquiry {
+  border: 0.4px solid;
+  width: 250px;
+  margin-right: 10px;
+  border-radius: 3px;
+  padding: 3px;
+}
+.Support-request {
+  border: 0.4px solid;
+  width: 250px;
+  margin-left: 60px;
+  border-radius: 3px;
+  padding: 3px;
+}
+.General {
+  display: flex;
+  min-height: 2vh;
+  margin-bottom: 20px;
+ height: 35px;
+}
+.type {
+    margin-top: 2%;
+  }
+.mg {
+  
+  width: 17%;
+  margin-bottom: 10px; 
+}
+.btn {
+  width: 100%;
+  height: 30px;
+  background-color: rgb(12, 125, 105);
+}
+.mssg {
+  width: 500%;
+  height: 100px;
+  border-radius: 4px;
+}
+.message{ margin-bottom: 40px;}
+.email {
+  width: 100%;
+  margin: 1%;
+  height: 40px;
+  border-radius: 3px;
+  margin-bottom: 3px;
+}
+.qry {
+  margin-bottom: 10%;
+  margin-top: 20%;
+}
+.check{ margin-bottom: 10px;}
+span { color: red;}

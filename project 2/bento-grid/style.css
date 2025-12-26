@@ -1,0 +1,127 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/DMSans-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "DM Sans Medium";
+  src: url("/assets/fonts/DMSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "DM Sans Medium Italic";
+  src: url("/assets/fonts/DMSans-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+}
+
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Variables */
+:root {
+  --purple-100: hsl(254, 88%, 90%);
+  --purple-500: hsl(256, 67%, 59%);
+
+  --yellow-100: hsl(31, 66%, 93%);
+  --yellow-500: hsl(39, 100%, 71%);
+
+  --white: hsl(0, 0%, 100%);
+  --gray: hsl(0, 0%, 95%);
+  --black: hsl(0, 0%, 7%);
+}
+html {
+  font-family: "DM Sans", sans-serif;
+  font-size: 62.5%;
+}
+body {
+  font-size: 1.8rem;
+  display: grid;
+  place-content: center;
+  background: var(--gray);
+}
+img {
+}
+h1,
+h2 {
+  font-weight: 800;
+}
+h1 {
+  font-size: 5rem;
+  line-height: 5.5rem;
+}
+h2 {
+  font-size: 2.5rem;
+  line-height: 3.5rem;
+}
+.container {
+  max-width: 36rem;
+  padding: 2rem 1rem;
+  display: grid;
+  gap: 2.3rem;
+}
+.card {
+  border-radius: 1rem;
+  display: grid;
+}
+.card img {
+  width: 20rem;
+}
+.box1 {
+  background: var(--purple-500);
+  color: var(--white);
+  padding: 2.5rem 3rem;
+  justify-items: center;
+}
+.box1 h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.box1 span {
+  color: var(--yellow-500);
+}
+.box2 {
+  background-color: var(--white);
+  padding: 1rem;
+  gap: 1.4rem;
+}
+.box2 img {
+  width: 100%;
+}
+.box3 {
+  background-color: var(--yellow-500);
+  padding: 1.6rem 2.2rem;
+  overflow: hidden;
+}
+.box3 img {
+  transform: translateY(32px);
+}
+.box4 {
+  background-color: var(--purple-100);
+  text-align: center;
+  padding: 2.5rem 3.5rem;
+  gap: 1.5rem;
+  justify-items: center;
+}
+.box5 {
+  background-color: var(--purple-500);
+  padding: 2.5rem 3.5rem;
+  color: var(--white);
+  gap: 3.5rem;
+  text-align: center;
+  justify-items: center;
+}
+.box6{ background-color: var(--white); gap: 1.5rem; padding: 1rem 1.5rem;}
+.box6 img {width: 16rem;}
+.box7{ background-color: var(--yellow-100); padding:3.5rem 1.5rem; gap: 1.5rem; }
+.box7 span{ font-style: italic; color: var(--yellow-500);}
+.box8{ background-color: var(--yellow-500); gap: 1.5; padding: 2.5rem 1.5rem;}

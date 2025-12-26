@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signup Form</title>
+  </head>
+  <body>
+    <div
+      style="
+        color: rgb(64, 38, 209);
+        font-size: larger;
+        background-color: hsl(135, 96%, 30%);
+      "
+    >
+      <h1 id="title">Gabriel signup form</h1>
+      <p id="description" style="color: blue; background-color: bisque">
+        This a form that will contain information about Mr Gabriel
+      </p>
+
+      <form id="Survey-form">
+        <div class="form-class">
+          <label for="First Name">First Name</label>
+          <input
+            type="text"
+            id="First Name"
+            placeholder="Enter your First name"
+            class="Form input"
+            required
+          />
+        </div>
+        <div class="Form class">
+          <label for="Last Name">Last Name</label>
+          <input
+            type="text"
+            id="Last Name"
+            placeholder="Enter your Class"
+            class="Form input"
+            required
+          />
+          <div class="Form class">
+            <label for="Search">Search</label>
+            <input
+              type="text"
+              id="Search"
+              placeholder="Search"
+              name="search"
+              class="Form input"
+              required
+            />
+            <button type="submit">search</button>
+
+            <div class="button">
+              <input type="radio" name="General Enquiry" id="1" />
+              <label for="General Enquiry">General Enquiry</label>
+            </div>
+          </div>
+        </div>
+        <div class="Form class">
+          <label for="E-mail">E-mail</label>
+          <input
+            type="email"
+            id="E-mail"
+            placeholder="Enter your E-mail"
+            class="Form input"
+            required
+          />
+        </div>
+        <div class="Form class">
+          <label for="Password">Password</label>
+          <input
+            type="password"
+            id="Password"
+            placeholder="Enter your Password"
+            class="Form Input"
+            required
+          />
+        </div>
+        <div class="Form class">
+          <label for="Date of Birth">Date of Birth</label>
+          <input
+            type="date"
+            id="Date of Birth"
+            placeholder="Enter your Date of Birth"
+            class="Form Input"
+            required
+          />
+        </div>
+        <div class="Form Class">
+          <p>Which Option best describe your favorite Clour</p>
+          <select name="dropdown" id="Dropdown" class="Form input" required>
+            <option value="" disabled selected>Pick Color</option>
+            <option value="White">White</option>
+            <option value="Blue">Blue</option>
+            <option value="Black">Black</option>
+            <option value="Red">Red</option>
+            <option value="Purple">Purple</option>
+          </select>
+        </div>
+
+        <div class="Form Class">
+          <input type="submit" value="submit" class="Form submit" />
+          <input type="reset" value="reset" class="form reset" />
+        </div>
+      </form>
+    </div>
+    <p>This <a href="#title">link</a> takes you to the title section</p>
+  </body>
+</html>

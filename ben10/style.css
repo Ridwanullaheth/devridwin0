@@ -1,0 +1,229 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%; /*62.5/100*16=10px*/
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+}
+body {
+  font-size: 1.5rem;
+}
+header {
+  /* Text colors are also inherited by children elements */
+  color: #2b16cb;
+  background-color: #728308;
+  padding: 3rem 0;
+  text-align: center;
+  /*  fixed positioning  */
+  position: fixed;
+  top: 0;
+
+  width: 100%;
+  z-index: 10;
+}
+
+header h1 {
+  border: 0.8rem solid white;
+  display: inline-block;
+  padding: 0.7rem 2rem;
+  border-radius: 4rem;
+}
+/* SECTION - BANNER */
+.banner {
+  position: relative;
+}
+/* Banner Image */
+.banner img {
+  /* To cover the entire section */
+  display: block;
+  width: 100%;
+}
+
+.banner .welcome {
+  font-size: 5rem;
+  padding: 3rem;
+  position: absolute;
+  left: 0%;
+  top: 50%;
+  color: white;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.banner .welcome span {
+  font-size: 1.5em;
+}
+/*.banner {  position: relative;
+}
+.banner {
+  width: 100%;
+}
+/* Navigation Links 
+.banner img {
+  width: 100%;
+}
+.banner.welcome {
+  position: absolute;
+  left: 0;
+  top: 30%;
+
+  font-size: 6rem;
+  color: white; background-color: rgba(255, 255, 255, 0.486);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}*/
+nav {
+  background: #f4f4f4;
+  padding: 2rem;
+  position: sticky;
+  top: 35;
+}
+
+nav ul {
+  display: flex;
+  justify-content: space-between;
+  list-style-type: none;
+  font-size: 2rem;
+  padding: 2.5rem 6rem;
+}
+nav li a {
+  text-decoration: none;
+  color: #4b4b4b;
+}
+nav li a:hover {
+  text-decoration: underline;
+}
+nav li a.join {
+  color: #728308;
+}
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+article h2 {
+  color: yellow;
+  font-size: 4.2rem;
+  margin-bottom: 2rem;
+}
+article p {
+  font-size: 1.6rem;
+  line-height: 3rem;
+  color: #4b4b4b;
+}
+article p::first-line {
+  font-weight: 600;
+  font-size: 2rem;
+}
+
+article p::selection {
+  background: #08834a;
+  color: #fff;
+}
+section.images {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-image: url("https://i.ibb.co/NZYDg9K/ben10-background.png");
+  background-attachment: fixed;
+  padding: 4rem 0;
+}
+
+section.images img {
+  width: 32rem;
+}
+/* SECTION - IMAGES */
+section.images {
+  text-align: center;
+}
+
+section.images img {
+  width: 30rem;
+  margin: 0 1rem;
+  vertical-align: middle;
+  transition: all 0.3s ease-in-out;
+}
+
+section.images img:hover {
+  transform: scale(1.25);
+}
+/*Section Newsletter*/
+section.newsletter {
+  padding: 8rem 4rem;
+  background-color: #f4f4f4;
+  text-align: center;
+  color: rgb(255, 157, 127);
+}
+section.newsletter h2 {
+  font-size: 3.4rem;
+  margin: 2rem 0;
+}
+section.newsletter p {
+  font-size: 2rem;
+  margin: 2rem 0;
+}
+form input {
+  background-color: white;
+  padding: 1.2rem 2rem;
+  font-size: 2rem;
+  margin: 5rem 0;
+  border-radius: 4rem;
+  border: 5px solid #ced4da;
+  outline: none;
+}
+form input:focus:valid {
+  background-color: rgb(185, 255, 127);
+  border: #728308 solid 4px;
+}
+form input:not(:placeholder-shown):invalid {
+  background-color: blue;
+  border: 4px solid rgb(235, 69, 47);
+}
+/* FOOTER */
+.Copyright {
+  text-align: center;
+  font-size: 2rem;
+}
+@media screen and (max-width: 1024px) {
+  .banner .welcome {
+    font-size: 4rem;
+    padding: 2rem;
+    top: 35%;
+  }
+  section.images img {
+    width: 28rem;
+  }
+}
+@media screen and (max-width: 768px) {
+  nav {
+    position: static;
+  }
+  nav ul {
+    flex-wrap: wrap;
+    gap: 3rem;
+  }
+  nav ul li {
+    flex-basis: 40%;
+  }
+  section.images img {
+    width: 20rem;
+  }
+}
+@media screen and (max-width:600px) {header {padding: 1rem 0;}
+  
+}
+@media screen and (max-width:480px) { header{ position: static;}
+nav ul li {
+  flex-basis: 100%;
+  text-align: center;
+}
+article h2 { font-size: 3rem;}
+article p { }
+  
+}

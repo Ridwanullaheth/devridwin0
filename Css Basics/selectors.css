@@ -1,0 +1,15 @@
+p {
+    background-color: bisque; text-transform: uppercase;
+}
+p.error { color: rgba(223, 11, 11, 0.927);}
+p.success.feedback  {
+    background-color: rgb(17, 237, 17);
+}
+/* Descenfant Selectors */
+div p {
+    background-color: rgb(166, 241, 91);
+}
+/* grouping selectors */
+#content {
+    background-color:black;
+}

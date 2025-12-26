@@ -1,0 +1,22 @@
+body {
+    background-color: rgba(5, 20, 25, .9);
+}
+p { color: rgba(255, 255, 255, 0.543); font-size: small; }
+nav {
+    color: azure;font-size: larger;
+}
+header { text-align: center; color: rgb(4, 255, 0); font-size: larger;}
+.Op { color: azure; font-size: medium; padding-top: 100px;font-size: 50px;}
+h5 { padding-left: 600px; color: azure;}
+.OR { font-size:50px; padding-left: 500px; color:white; padding-top: 30px;}
+.OQ {font-size:xx-large; color:white; padding-left: 300px;}
+.L {text-align: left; color: white;  padding-bottom:70px;}
+.L2 {color: white; font-size: xx-large;}
+.R { text-align:center; font-size: xx-large; color: white;}
+.img { width: 500px; height: 500px; float: left; border: 50px solid rgba(2, 40, 50, 0.9);}
+.MM { color: white; font-size: larger;}
+.mm { color: rgb(240, 240, 26); font-size: larger;}
+h3 { color: rgba(255, 255, 255, 0.61); font-size: larger;}
+.text { color: white; font-size: larger;}
+
+h5 { }

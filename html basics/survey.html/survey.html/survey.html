@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Survey form</title>
+  </head>
+  <body>
+    <div>
+      <h1 id="title">Careerconnects survey form</h1>
+      <p id="description">
+        Thank you for taking the time to help us improves the platform
+      </p>
+
+      <form id="Survey-form">
+        <!--Why survey form here?-->
+        <div class="form-class">
+          <!--Must this always be form class-->
+          <label for="Name">Name</label>
+          <!--Label makes it possible for me to click on the id and i will be able to input-->
+          <input
+            type="Name"
+            id="Name"
+            placeholder="enter"
+            class="form input"
+            required
+          />
+        </div>
+        <!-- E mail Input-->
+        <div class="form-class">
+          <!--Can we style this particular div and wont affect odas.-->
+          <label for="e-mail"> E-mail</label>
+          <input
+            type="e-mail"
+            id="e-mail"
+            placeholder="Enter your email"
+            class="form input"
+            required
+          />
+        </div>
+        <!--
+            <input type="submit" value="submit" />
+        -->
+        <div class="form class">
+          <label for="age"> age</label>
+          <input
+            type="number"
+            id="age"
+            placeholder="Enter your age"
+            class="form input"
+            min="18"
+            max="50"
+            required
+          />
+        </div>
+        <!--drop down menu-->
+        <div class="form class">
+          <p>which option best describes your current role?</p>
+          <!--select>option*5-->
+          <select name="Dropdown" id="Dropdown" class="form input" required>
+            <!--What is the use of Id here-->
+            <option value="" disabled selected>select your role</option>
+            <option value="student">student</option>
+            <option value=" full time">full time</option>
+            <option value="others">others</option>
+          </select>
+        </div>
+        <!--Radio Buttons-->
+        <div class="form-class">
+          <p>would you recommend Careerconnects to a friend?</p>
+          <!--We achieve d radio button here because of the type we used?-->
+          <input
+            type="radio"
+            value="definitely"
+            id="definitely"
+            class="form radio"
+            name="option"
+          />
+          <label for="definitely">definitely</label>
+          <!--diff betw Id AND Value?-->
+          <input
+            type="radio"
+            value="maybe"
+            id="maybe"
+            class="form radio"
+            name="option"
+          />
+          <label for="maybe">maybe</label>
+          <input
+            type="radio"
+            name="option"
+            id="nah"
+            value="nah"
+            class="form radio"
+          />
+          <label for="nah">nah</label>
+        </div>
+        <div class="form class">
+          <p>What is your favorite feature of Careerconnects</p>
+          <!--This option is not showing at d end result-->
+          <select name="" id="dropdown" class="form input" required>
+            <option value="" disabled selected>pick one</option>
+            <option value="Challenges">Challenges</option>
+            <option value="project">project</option>
+            <option value="community">community</option>
+            <option value="open source">open source</option>
+          </select>
+        </div>
+        <!--checkbox-->
+        <div class="form class">
+          <p>what wil you like to see imporved? (check all that apply?)</p>
+          <input
+            type="checkbox"
+            id="front"
+            class="form check"
+            name="front"
+            value="front"
+          />
+          <label for="front">front-end projects</label>
+          <input
+            type="checkbox"
+            id="back"
+            class="form check"
+            name="back"
+            value="back"
+          />
+          <label for="back">back-end project</label>
+          <input
+            type="checkbox"
+            name="data science"
+            id="data science"
+            value="data"
+            class="form check"
+          />
+          <label for="data">data-science</label>
+          <input
+            type="checkbox"
+            id="project"
+            class="form check"
+            name="project"
+            value="project"
+          />
+          <label for="project">project management</label>
+        </div>
+        <div class="form-class">
+          <textarea
+            name="text"
+            id="textarea"
+            class="form input"
+            cols="40"
+            rows="6"
+            placeholder="Enter your comment here"
+          ></textarea>
+          <!-- submit and reset button-->
+          <div class="form class">
+            <input type="submit" value="submit" class="form submit" />
+            <input type="reset" value="reset" class="form reset" />
+          </div>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>

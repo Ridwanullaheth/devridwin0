@@ -1,0 +1,287 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/static/DMSans-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "DM Sans Medium";
+  src: url("/assets/fonts/static/DMSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "DM Sans Medium Italic";
+  src: url("/assets/fonts/static/DMSans-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+}
+
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Variables */
+:root {
+  --purple-100: hsl(254, 88%, 90%);
+  --purple-500: hsl(256, 67%, 59%);
+
+  --yellow-100: hsl(31, 66%, 93%);
+  --yellow-500: hsl(39, 100%, 71%);
+
+  --white: hsl(0, 0%, 100%);
+  --gray: hsl(0, 0%, 95%);
+  --black: hsl(0, 0%, 7%);
+}
+
+html {
+  font-family: "DM Sans", sans-serif;
+  font-size: 62.5%;
+}
+
+body {
+  font-weight: normal;
+  font-size: 1.8rem;
+  display: grid;
+  place-items: center;
+  background: var(--gray);
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+h1,
+h2 {
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: 4rem;
+  line-height: 5.5rem;
+}
+
+h2 {
+  font-size: 2.5rem;
+  line-height: 3.5rem;
+}
+
+.container {
+  padding: 2rem 1rem;
+  display: grid;
+  gap: 2.5rem;
+  max-width: 36rem;
+}
+
+.card {
+  border-radius: 1rem;
+  display: grid;
+  overflow: hidden;
+}
+
+.card img {
+  width: 20rem;
+}
+/* CARD RATING */
+.box1 {
+  background-color: var(--purple-500);
+  color: var(--white);
+  padding: 2.5rem 3rem;
+  justify-items: center;
+}
+
+.box1 h1 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.box1 span {
+  color: var(--yellow-500);
+}
+
+/* CARD MULTIPLE ACCOUNTS & PLATFORM */
+.box2 {
+  background: var(--white);
+  gap: 1.4rem;
+  padding: 1rem;
+}
+
+.box2 img {
+  width: 100%;
+}
+
+/* CARD CONSISTENT SCHEDULE */
+.box3 {
+  background: var(--yellow-500);
+  padding: 1.6rem 2.2rem;
+}
+
+.box3 img {
+  transform: translateY(16px);
+}
+
+/* CARD SCHEDULE SM */
+.box4 {
+  gap: 1.4rem;
+  justify-items: center;
+  background: var(--purple-100);
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+}
+
+/* CARD GROW FOLLOWERS */
+.box5 {
+  background: var(--purple-500);
+  text-align: center;
+  padding: 2.5rem 3.5rem;
+  color: var(--white);
+  justify-items: center;
+  gap: 3.5rem;
+}
+
+/* CARD AUDIENCE GROWTH */
+.box6 {
+  background: var(--white);
+  gap: 1.5rem;
+  padding: 1rem 1.5rem;
+}
+
+/* CARD CREATE POST */
+.box7 {
+  background: var(--yellow-100);
+  padding: 1rem 1.5rem;
+  gap: 1.5rem;
+}
+
+.box7 span {
+  color: var(--purple-500);
+  font-style: italic;
+}
+
+/* CARD AI CONTENT */
+.box8 {
+  background: var(--yellow-500);
+  padding: 1rem 1.5rem;
+}
+
+.box8 img {
+  gap: 1.5rem;
+}
+
+@media screen and (min-width: 640px) {
+  .container {
+    max-width: 60rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+  .box1 {
+    grid-column: span 2;
+  }
+
+  .box5 {
+    grid-column: span 2;
+    grid-row: 6;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  h1 {
+    font-size: 5rem;
+  }
+  h2 {
+    font-size: 3rem;
+  }
+
+  p {
+    font-size: 1.8rem;
+  }
+
+  .container {
+    /* grid-template-columns: repeat(12, 1fr); */
+    /* Ensures all columns are equal regardless of content */
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    /* grid-template-areas: "box1 box2 box2 box3"; */
+    grid-template-rows: repeat(9, 6.5rem);
+    max-width: 120rem;
+    gap: 3rem;
+    align-items: initial;
+  }
+  .card {
+    text-align: left;
+  }
+
+  .box1 {
+    grid-column: 4 / 10;
+    grid-row: 1 / 4;
+    padding: 2.5rem 3.25rem;
+    align-content: center;
+  }
+
+  .box2 {
+    grid-column: 4 / 7;
+    grid-row: 4 / 7;
+  }
+
+  .box3 {
+    grid-column: 7 / 10;
+    grid-row: 4 / 7;
+  }
+
+  .box4 {
+    grid-column: 10 / 13;
+    grid-row: 1 / 7;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+    padding: 2.5rem 3rem;
+  }
+
+  .box4 img {
+    width: 32rem;
+  }
+
+  .box5 {
+    grid-column: 7 / 13;
+    grid-row: 7 / 10;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    align-items: center;
+    text-align: left;
+  }
+
+  .box5 img {
+    width: 100%;
+  }
+
+  .box6 {
+    grid-column: 4/7;
+    grid-row: 7 / 10;
+  }
+
+  .box6 img {
+    width: 16rem;
+  }
+
+  .box7 {
+    grid-column: 1 / 4;
+    grid-row: 1 / 5;
+    align-content: center;
+  }
+
+  .box8 {
+    grid-column: 1 / 4;
+    grid-row: 5 / 10;
+    gap: 2rem;
+  }
+
+  .box8 img {
+    width: 100%;
+  }
+}

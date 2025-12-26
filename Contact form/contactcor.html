@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="./contactcor.css" />
+  </head>
+  <body>
+    <form class="form-container">
+      <h1>Contact Us</h1>
+      <div class="form-group__text">
+        <div class="form-group half">
+          <label class="form-group__label" for="first-class"> First Name*</label>
+          <input class="form-group__input" type="text" id="first-name" />
+        </div>
+        <div class="form-group half">
+          <label class="form-group__label" for="last-name"> Last Name*</label>
+          <input class="form-group__input" type="text" id="last-name"/>
+        </div>
+      </div>
+      <div class="form-group__email">
+        <label class="form-group__label" for="Email">E-mail address*</label>
+        <input class="form-group__input" type="email" id="email"/>
+      </div>
+      <div class="form-group__radio">
+        <span class="form-group__label"> Query Type* </span>
+        <label for="radio-enquiry">
+          <input type="radio" name="enquiry" id="radio-enquiry"/>
+          <span>General Enquiry</span>
+        </label>
+        <label for="radio-request">
+          <input type="radio" name="enquiry" id="radio-request"/>
+          <span>Support Request</span>
+        </label>
+      </div>
+      <div class="form-group__textarea">
+        <label for="textarea">Message *</label>
+        <textarea name="textarea" id="textarea"></textarea>
+      </div>
+
+      <label for="checkbox">
+        <input type="checkbox" />
+        <span>I consent to being contacted by the team *</span>
+      </label>
+
+      <input type="button" value="submit" class="form_submit" />
+    </form>
+  </body>
+</html>

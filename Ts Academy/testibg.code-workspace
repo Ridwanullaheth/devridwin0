@@ -1,0 +1,70 @@
+{
+	"folders": [
+		{
+			"path": "../Css Basics"
+		},
+		{
+			"path": "../ben10"
+		},
+		{
+			"path": "../html basics"
+		},
+		{
+			"path": "../qr code"
+		},
+		{
+			"path": "../Contact form"
+		},
+		{
+			"path": "../grid"
+		},
+		{
+			"path": "../project 2"
+		},
+		{
+			"path": "../flexbox"
+		},
+		{
+			"path": "../layout"
+		},
+		{
+			"path": "../bento-grid-complete"
+		},
+		{
+			"path": "../Hotel landing"
+		},
+		{
+			"path": "../animation"
+		},
+		{
+			"path": "../Portfolio"
+		},
+		{
+			"path": "../javascript_Basics"
+		},
+		{
+			"path": "../java exercise"
+		},
+		{
+			"path": "../javascript_basics2"
+		},
+		{
+			"path": "../project"
+		},
+		{
+			"path": "../DOM"
+		},
+		{
+			"path": "../javascript project"
+		},
+		{
+			"path": "../React"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Ts Academy"
+	}
+}

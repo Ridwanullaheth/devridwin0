@@ -1,0 +1,32 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* *::before *::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  font-family: "Inter", serif;
+  font-weight: 300;
+  font-size: 62.5%;
+}
+:root {
+  --black: #171321;
+  --dkblue: #0d314b;
+  --plum: #4b0d49;
+  --hotmag: #e415cc;
+  --magenta: #db10c3;
+  --aqua: #74dcdc;
+  --white: #f7f8fa;
+  --font-size: 1.3rem;
+  --sans:  Inter, serif;
+}
+body {
+  padding: 0;
+  margin: 0;
+  background: var(--black);
+  font-size: var(--font-size);
+  color: var(--white);
+  font-family: var(--sans);
+}
